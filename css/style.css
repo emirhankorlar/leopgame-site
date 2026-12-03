@@ -73,3 +73,21 @@ footer{background:#111;color:#8d877c;font-size:14px;border-top:1px solid #26231f
 .reveal{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}.reveal.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
+
+/* v5: calm neutral + 3D */
+.game{background:var(--paper);color:var(--ink);padding:clamp(60px,8vw,110px) 0}
+.game:nth-of-type(odd){background:#fff}
+.game .kicker,.game.dk .kicker{color:var(--mut)}
+.game .sub{opacity:1;color:var(--mut)}.desc{opacity:1;color:#3d3a34}
+.store,.game.dk .store{background:var(--ink);color:#fff}
+.store.off,.game.dk .store.off{background:transparent;color:var(--mut);box-shadow:inset 0 0 0 1px #00000026}
+.pv,.game.dk{opacity:1}.pv{color:var(--mut)}.pv:hover{color:var(--ink)}
+.gi{box-shadow:0 6px 16px -6px rgba(0,0,0,.3)}
+.pills a{box-shadow:inset 0 0 0 1px var(--line)}
+.hero-in{perspective:1600px}
+.game-ph{perspective:1400px;transform-style:preserve-3d}
+.game-ph img{box-shadow:0 30px 50px -22px rgba(0,0,0,.35);will-change:transform;backface-visibility:hidden}
+.game.land .game-ph{transform-style:preserve-3d}.game.land .game-ph img{box-shadow:0 24px 40px -18px rgba(0,0,0,.4)}
+@keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
+.hero-art img{animation:float 6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.hero-art img{animation:none}}
