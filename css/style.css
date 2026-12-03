@@ -91,3 +91,12 @@ footer{background:#111;color:#8d877c;font-size:14px;border-top:1px solid #26231f
 @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
 .hero-art img{animation:float 6s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.hero-art img{animation:none}}
+
+/* v6: clean side-by-side, no overlap */
+.game-ph{height:auto;min-height:0;display:flex;gap:clamp(14px,2vw,26px);justify-content:center;align-items:flex-start;perspective:1200px}
+.game-ph img{position:static!important;width:calc(50% - 13px);max-width:290px;height:auto;border-radius:26px;box-shadow:0 24px 44px -22px rgba(0,0,0,.4),0 0 0 1px rgba(0,0,0,.06)}
+.game-ph img:nth-child(2){margin-top:56px}
+.game.land .game-ph{display:grid;gap:14px;align-items:start}.game.land .game-ph img{width:100%;max-width:none;margin:0;border-radius:18px}
+.game{padding:clamp(70px,9vw,130px) 0;border-top:1px solid var(--line)}
+.game-in{gap:clamp(36px,6vw,110px)}
+@media(max-width:820px){.game-ph img:nth-child(2){margin-top:36px}.game-ph{max-width:460px;margin:0 auto}}
