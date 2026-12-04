@@ -172,10 +172,10 @@ footer{border-top:1px solid #1d2227;padding:24px 20px;text-align:center;color:#6
 <div class="cvp-intro">
   <span class="cvp-label">Privacy and KVKK Notice</span>
   <p>When you use the Tomy’s Room app, we explain clearly, under Turkish Personal Data Protection Law No. 6698 (KVKK), what information is processed, why and how. This notice applies only to this app.</p>
-  <div class="cvp-meta"><span class="cvp-chip">Last updated <b>December 2, 2026</b></span><span class="cvp-chip">iOS</span></div>
+  <div class="cvp-meta"><span class="cvp-chip">Last updated <b>December 4, 2026</b></span><span class="cvp-chip">iOS and Android</span></div>
 </div>
 
-<div class="cvp-warn"><strong>No account, no server.</strong> Your progress is kept only on your device. Google AdMob processes data to show ads; we ask for your permission and you can decline.</div>
+<div class="cvp-warn"><strong>No sign-in or membership.</strong> We do not ask for a name, email or password; only a random account code is created. Your progress is backed up on your device and, under this code, on a server, so you can restore it even if you delete the game. Google AdMob processes data to show ads; we ask for your permission and you can decline.</div>
 
 <nav class="cvp-toc">
   <a href="#cvp-sorumlu"><span>01</span>Data controller</a>
@@ -199,32 +199,35 @@ footer{border-top:1px solid #1d2227;padding:24px 20px;text-align:center;color:#6
 <section class="cvp-sec" id="cvp-veriler">
   <h2><span class="cvp-num">02</span>Data processed</h2>
   <div class="cvp-data">
-    <div class="cvp-row"><h4>Game progress</h4><p>Levels, stars, coins, vehicle counts, settings and language preference are stored on your device. They are not sent to our servers.</p><span class="cvp-tag">On your device only</span></div>
+    <div class="cvp-row"><h4>Game save</h4><p>Levels, stars, coins, vehicle counts, purchased entitlements, settings and language preference are stored on your device.</p><span class="cvp-tag">Backup on device and server</span></div>
+    <div class="cvp-row"><h4>Account code and server backup (Google Firebase)</h4><p>The game generates a random, unguessable account code for you. A backup of your game save is stored under this code on Google Firebase (Cloud Firestore and anonymous authentication), on servers in Europe. The code is not linked to your name, email or phone. Anyone who knows the code can open the save, so do not share the code with anyone.</p><span class="cvp-tag">Google Firebase</span></div>
     <div class="cvp-row"><h4>Advertising data (Google AdMob)</h4><p>Advertising ID (if you allow), IP address, approximate location, device and interaction information are processed by Google to show and measure ads.</p><span class="cvp-tag">Google AdMob</span></div>
-    <div class="cvp-row"><h4>Purchase information</h4><p>Purchases are processed by Apple. We do not see your card or payment details; we only receive the purchase confirmation.</p><span class="cvp-tag">Apple</span></div>
+    <div class="cvp-row"><h4>Purchase information</h4><p>Payments are processed by the Apple App Store or Google Play. We do not see your card or payment details.</p><span class="cvp-tag">Processed by the store</span></div>
+    <div class="cvp-row"><h4>Purchase verification (RevenueCat)</h4><p>RevenueCat is used to verify your purchases and restore them on a new install. RevenueCat processes a random anonymous user ID, purchase/receipt information, country and device information; it does not process your name or email.</p><span class="cvp-tag">RevenueCat</span></div>
   </div>
   <div class="cvp-note"><strong>Not collected:</strong> name, email, contacts, photos, precise location, microphone and camera data. There is no account or sign-in.</div>
 </section>
 <section class="cvp-sec" id="cvp-gorunurluk">
   <h2><span class="cvp-num">03</span>Who sees what</h2>
   <div class="cvp-table">
-    <div class="cvp-trow"><b>Game progress</b><span>Only you; it stays on your device</span></div>
+    <div class="cvp-trow"><b>Game save</b><span>You (on your device and with your account code). The developer can technically access the server backup; we do not review saves routinely and never sell or share them</span></div>
     <div class="cvp-trow"><b>Advertising data</b><span>Google AdMob (for ads only)</span></div>
-    <div class="cvp-trow"><b>Purchases</b><span>Apple App Store</span></div>
+    <div class="cvp-trow"><b>Purchase records</b><span>RevenueCat and the store (Apple/Google); the developer sees aggregate revenue statistics</span></div>
   </div>
-  <p>As the publisher we hold no personal data belonging to users.</p>
+  <p>As the developer we see only aggregate, non-identifying statistics in the AdMob dashboard.</p>
 </section>
 <section class="cvp-sec" id="cvp-amaclar">
   <h2><span class="cvp-num">04</span>Purposes</h2>
-  <ul><li>To provide the game and store your progress on your device<small>KVKK Art. 5/2-c: providing the service</small></li><li>To show ads and process purchases<small>KVKK Art. 5/2-f and explicit consent (advertising ID)</small></li></ul>
+  <ul><li>To provide the game and store your progress<small>KVKK Art. 5/2-c: providing the service</small></li><li>To back up your progress and restore it with your account code when you delete the game or change phones<small>KVKK Art. 5/2-c: providing the service</small></li><li>To verify and restore purchases and prevent abuse<small>KVKK Art. 5/2-c and 5/2-f</small></li><li>To show and measure ads<small>KVKK Art. 5/2-f and explicit consent (advertising ID)</small></li></ul>
 </section>
 <section class="cvp-sec" id="cvp-aktarim">
   <h2><span class="cvp-num">05</span>Ads and transfers</h2>
   <p>The game shows rewarded ads (optional) and occasional interstitial ads. The "Ad-free" purchase removes interstitial ads. In Europe and the United Kingdom, Google's consent message is shown; on iOS the tracking permission is asked and you can decline. If you decline, ads are not personalized. You can change your choice in Settings under "Ad privacy options" and reset your advertising ID in device settings.</p>
+  <p>Advertising data may be processed by Google on servers abroad (<a href="https://policies.google.com/privacy">policies.google.com/privacy</a>). Purchase data may be processed by RevenueCat abroad, including in the US (<a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>). Your game backup is kept on Google Firebase servers in Europe.</p>
 </section>
 <section class="cvp-sec" id="cvp-silme">
   <h2><span class="cvp-num">06</span>Deleting data</h2>
-  <p>You have no account held by us. Uninstalling the app from your device permanently deletes all your game data. You can reset your advertising ID in device settings.</p>
+  <p>There is no membership account. Uninstalling the app deletes the data on your device; it does not delete the server backup (so you can restore with your code). To have the server backup deleted, email your account code (Settings › Account code) to <a href="mailto:emirhankorlar@gmail.com">emirhankorlar@gmail.com</a>; the record is permanently deleted within 30 days, after which restoring with the code is no longer possible. You can reset your advertising ID in device settings.</p>
 </section>
 <section class="cvp-sec" id="cvp-haklar">
   <h2><span class="cvp-num">07</span>KVKK rights</h2>
@@ -232,7 +235,7 @@ footer{border-top:1px solid #1d2227;padding:24px 20px;text-align:center;color:#6
 </section>
 <section class="cvp-sec" id="cvp-cocuklar">
   <h2><span class="cvp-num">08</span>Children</h2>
-  <p>The game is suitable for all ages and does not knowingly collect personal data. Ads are configured for a general audience, not for children; users under 18 should use the app with the permission of a parent or guardian.</p>
+  <p>The game is suitable for all ages and does not knowingly collect personal data (the account code is random and not linked to a person). Ads are configured for a general audience, not for children; users under 18 should use the app with the permission of a parent or guardian.</p>
 </section>
 <section class="cvp-sec" id="cvp-degisiklik">
   <h2><span class="cvp-num">09</span>Changes</h2>
